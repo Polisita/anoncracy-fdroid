@@ -12,6 +12,10 @@ https://polisita.github.io/anoncracy-fdroid/fdroid/repo?fingerprint=73769D28EB24
 
 If you installed Anoncracy from Google Play, keep updating it there. The two editions use different signing keys and cannot update each other. Uninstalling can erase local drafts and history.
 
+## Android development
+
+[Browse the Android project](https://github.com/Polisita/anoncracy-android-foss) · [Report a bug](https://github.com/Polisita/anoncracy-android-foss/issues)
+
 ## Version 1.0.21 (42)
 
 [Signed APK](fdroid/repo/com.anoncracy.android_42.apk) · [Matching source](fdroid/repo/com.anoncracy.android_42_src.tar.gz) · [Source tag](https://github.com/Polisita/anoncracy-android-foss/tree/v1.0.21) · [GPLv3](LICENSE)
