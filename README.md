@@ -16,10 +16,10 @@ If you installed Anoncracy from Google Play, keep updating it there. The two edi
 
 [Browse the Android project](https://github.com/Polisita/anoncracy-android-foss) · [Report a bug](https://github.com/Polisita/anoncracy-android-foss/issues)
 
-## Version 1.0.21 (42)
+## Version 1.0.22 (43)
 
-[Signed APK](fdroid/repo/com.anoncracy.android_42.apk) · [Matching source](fdroid/repo/com.anoncracy.android_42_src.tar.gz) · [Source tag](https://github.com/Polisita/anoncracy-android-foss/tree/v1.0.21) · [GPLv3](LICENSE)
+[Signed APK](fdroid/repo/com.anoncracy.android_43.apk) · [Matching source](fdroid/repo/com.anoncracy.android_43_src.tar.gz) · [Source tag](https://github.com/Polisita/anoncracy-android-foss/tree/v1.0.22) · [GPLv3](LICENSE)
 
-APK SHA-256 `fd3fca3a357d246e3281dcb2d828de6596623937c48545e47eaa3c588f1ece26`
+APK SHA-256 `2e0e8d14c3240aa5895bf7dda66728b2e0c88ae05588b9083b5c33dd5ddd7c3d`
 
 The client connects to Anoncracy and sends visible discussion IDs for view counts after one second. [Privacy policy](https://anoncracy.com/privacy)
