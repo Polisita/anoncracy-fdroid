@@ -16,10 +16,10 @@ If you installed Anoncracy from Google Play, keep updating it there. The two edi
 
 [Browse the Android project](https://github.com/Polisita/anoncracy-android-foss) · [Report a bug](https://github.com/Polisita/anoncracy-android-foss/issues)
 
-## Version 1.0.22 (43)
+## Version 1.0.23 (44)
 
-[Signed APK](fdroid/repo/com.anoncracy.android_43.apk) · [Matching source](fdroid/repo/com.anoncracy.android_43_src.tar.gz) · [Source tag](https://github.com/Polisita/anoncracy-android-foss/tree/v1.0.22) · [GPLv3](LICENSE)
+[Signed APK](fdroid/repo/com.anoncracy.android_44.apk) · [Matching source](fdroid/repo/com.anoncracy.android_44_src.tar.gz) · [Source tag](https://github.com/Polisita/anoncracy-android-foss/tree/v1.0.23) · [GPLv3](LICENSE)
 
-APK SHA-256 `2e0e8d14c3240aa5895bf7dda66728b2e0c88ae05588b9083b5c33dd5ddd7c3d`
+APK SHA-256 `ef82f41a46a97e1b8c95e83aea15fc08baafbc2a3c8c5ddd0620e9f5415cbe0a`
 
-The client connects to Anoncracy and sends visible discussion IDs for view counts after one second. [Privacy policy](https://anoncracy.com/privacy)
+The client connects to Anoncracy and sends visible discussion IDs for view counts after one second. Tap Play in a Fediverse post to load the video directly from YouTube. [Privacy policy](https://anoncracy.com/privacy)
